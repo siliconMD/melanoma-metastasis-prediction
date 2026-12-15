@@ -6,6 +6,6 @@ Kim JJH, Lee JWY, Yuan H, Zandigohar M, Han C, Haber R, Tsoukas M, Avanaki K. Pr
 
 ## Code version
 
-When reporting a reproduction or reuse of the analysis, cite the article and identify the code tag or commit you used. The paper references [the v1.0.0 source release](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0), commit `8c28323f78f9644390a2b928595c1f31a7f33789`.
+When reporting a reproduction or reuse of the analysis, cite the article and record the full Git commit SHA of the code you used. The paper links to the updated [v1.0.0 source release](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0). If you work from a Git checkout, use `git rev-parse HEAD` to record the commit.
 
 Citation is requested for scholarly attribution. The [MIT License](LICENSE) sets the terms for code reuse.

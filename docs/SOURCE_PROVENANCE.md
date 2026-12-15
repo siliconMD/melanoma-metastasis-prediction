@@ -1,6 +1,6 @@
 # Source provenance
 
-The published source was staged from frozen local packages for the September 18, 2026 primary analysis, aligned sensitivity analyses, and T-stage wrapper. The original package names are recorded in the [published source snapshot](https://github.com/siliconMD/melanoma-metastasis-prediction/blob/v1.0.0/docs/SOURCE_PROVENANCE.md).
+The release source was derived from frozen local packages for the September 18, 2026 primary analysis, aligned sensitivity analyses, and T-stage wrapper. The [v1.0.0 release](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0) linked from the paper now provides the updated source layout and documentation. The archived run manifests record the source checksums for the earlier execution packages.
 
 The T-stage wrapper originally depended on an older package name. Its required derivation, I/O, and execution layer was retained internally as `tstage_engine`, while imports of model, validation, and ensemble kernels were redirected to `primary_analysis`. The shared model, validation, and ensemble source files were byte-identical between the tested older dependency and the September 18 primary package before this refactor. Retired command-line entry points and older release candidates are not included.
 

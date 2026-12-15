@@ -1,6 +1,6 @@
 # Reproducibility guide
 
-To resume or verify a run that recorded source checksums, use the same code version that initialized it. For the published analysis, use the [v1.0.0 source archive](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0).
+For a new reproduction run, start from the updated [v1.0.0 source release](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0) and record the commit you use. To resume or verify an existing run, use source files that match the checksums in that run’s manifest. Earlier runs may require an archived copy of their source. Use a new output directory when starting a run with updated code.
 
 ## Environment creation
 

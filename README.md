@@ -4,7 +4,7 @@ Source code for internally validated prediction of documented distant metastasis
 
 ## Published analysis
 
-This repository provides the analysis code for the published study. The paper cites [GitHub release v1.0.0](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0), which records the exact analysis version. See [Citing this project](CITATION.md) for the article citation and release commit.
+This repository provides analysis code and reproduction instructions for the published study. The paper links to [GitHub release v1.0.0](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0), which provides the updated source distribution. See [Citing this project](CITATION.md) for how to identify the code you used.
 
 The published source archive excludes SEER records, record identifiers, individual predictions, fitted models, logs, and external checkpoints. The software is intended for research and the models have only been validated internally. See [Output coverage](docs/OUTPUT_STATUS.md).
 
@@ -20,7 +20,7 @@ Compatibility links support the original package paths used in the commands and 
 
 ## Verify the source files
 
-From this folder, run `shasum -a 256 -c SOURCE_MANIFEST.sha256`. The manifest covers the source files and documentation in this branch. For the original file layout and checksums, use the [v1.0.0 source archive](https://github.com/siliconMD/melanoma-metastasis-prediction/releases/tag/v1.0.0).
+From this folder, run `shasum -a 256 -c SOURCE_MANIFEST.sha256`. Use the manifest included with the branch or archive you downloaded. It records the checksums for that copy’s source files and documentation.
 
 ## Required private inputs
 
