@@ -1,0 +1,10 @@
+numpy==1.26.4
+pandas==2.2.1
+scipy==1.12.0
+scikit-learn==1.6.1
+interpret-core==0.7.8
+joblib==1.2.0
+cloudpickle==2.2.1
+psutil==5.9.0
+matplotlib==3.8.0
+threadpoolctl==3.6.0

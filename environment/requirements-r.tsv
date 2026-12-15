@@ -1,0 +1,67 @@
+package	version	dependencies
+logistf	1.26.1	mice,mgcv,formula.tools,Matrix
+mice	3.19.0	broom,dplyr,glmnet,lattice,mitml,nnet,Rcpp,rpart,tidyr,cpp11
+mgcv	1.9-4	nlme,Matrix
+formula.tools	1.7.1	operator.tools
+Matrix	1.7-5	lattice
+operator.tools	1.6.3.1	
+lattice	0.22-9	
+nlme	3.1-169	lattice
+broom	1.0.13	backports,cli,dplyr,generics,glue,lifecycle,purrr,rlang,stringr,tibble,tidyr
+dplyr	1.2.1	cli,generics,glue,lifecycle,magrittr,pillar,R6,rlang,tibble,tidyselect,vctrs
+glmnet	5.0	Matrix,foreach,shape,survival,Rcpp,RcppEigen
+mitml	0.4-5	pan,jomo,haven
+nnet	7.3-20	
+Rcpp	1.1.1-1.1	
+rpart	4.1.27	
+tidyr	1.3.2	cli,dplyr,glue,lifecycle,magrittr,purrr,rlang,stringr,tibble,tidyselect,vctrs,cpp11
+cpp11	0.5.5	
+backports	1.5.1	
+cli	3.6.6	
+generics	0.1.4	
+glue	1.8.1	
+lifecycle	1.0.5	cli,rlang
+purrr	1.2.2	cli,lifecycle,magrittr,rlang,vctrs
+rlang	1.2.0	
+stringr	1.6.0	cli,glue,lifecycle,magrittr,rlang,stringi,vctrs
+tibble	3.3.1	cli,lifecycle,magrittr,pillar,pkgconfig,rlang,vctrs
+magrittr	2.0.5	
+pillar	1.11.1	cli,glue,lifecycle,rlang,utf8,vctrs
+R6	2.6.1	
+tidyselect	1.2.1	cli,glue,lifecycle,rlang,vctrs,withr
+vctrs	0.7.3	cli,glue,lifecycle,rlang
+foreach	1.5.2	codetools,iterators
+shape	1.4.6.1	
+survival	3.8-6	Matrix
+RcppEigen	0.3.4.0.2	Rcpp
+pan	1.9	
+jomo	2.7-6	lme4,survival,MASS,ordinal,tibble
+haven	2.5.5	cli,forcats,hms,lifecycle,readr,rlang,tibble,tidyselect,vctrs,cpp11
+codetools	0.2-20	
+iterators	1.0.14	
+forcats	1.0.1	cli,glue,lifecycle,magrittr,rlang,tibble
+hms	1.1.4	cli,lifecycle,pkgconfig,rlang,vctrs
+readr	2.2.0	cli,clipr,crayon,glue,hms,lifecycle,R6,rlang,tibble,vroom,withr,cpp11,tzdb
+lme4	2.0-1	Matrix,MASS,Rdpack,boot,lattice,minqa,nlme,nloptr,reformulas,rlang,Rcpp,RcppEigen
+MASS	7.3-65	
+ordinal	2025.12-29	ucminf,MASS,Matrix,numDeriv,nlme
+utf8	1.2.6	
+stringi	1.8.7	
+pkgconfig	2.0.3	
+withr	3.0.2	
+Rdpack	2.6.6	rbibutils
+boot	1.3-32	
+minqa	1.2.8	Rcpp
+nloptr	2.2.1	
+reformulas	0.4.4	Matrix,Rdpack
+ucminf	1.2.3	
+numDeriv	2016.8-1.1	
+clipr	0.8.1	
+crayon	1.5.3	
+vroom	1.7.1	bit64,cli,crayon,glue,hms,lifecycle,rlang,tibble,tidyselect,tzdb,vctrs,withr,cpp11,progress
+tzdb	0.5.0	cpp11
+rbibutils	2.4.1	
+bit64	4.8.2	bit
+progress	1.2.3	crayon,hms,prettyunits,R6
+bit	4.6.0	
+prettyunits	1.2.0
